@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Student Productivity Dashboard</h1>
+    </header>
+    <main>
+      <section>
+        <h2>Statistics</h2>
+
+        <div class="total-task">
+          <p>Total Tasks</p>
+          <span>0</span>
+        </div>
+
+        <div class="completed">
+          <p>Completed</p>
+          <span>0</span>
+        </div>
+
+        <div class="pending">
+          <p>Pending</p>
+          <span>0</span>
+        </div>
+
+        <div class="study-hours">
+          <p>Study Hours</p>
+          <span>0</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Add Task</h2>
+
+        <form>
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" />
+
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" />
+
+          <label for="study-hours">Study Hours</label>
+          <input type="number" id="study-hours" min="0" />
+
+          <button class="button">Add Task</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>My Task</h2>
+
+        <ul class="ul"></ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
